@@ -1,11 +1,12 @@
 {
   "name": "oxc-typecheck-reproduction",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "lint": "oxlint --type-aware --type-check",
-    "bug": "oxlint --type-aware --type-check index.ts"
+    "lint": "oxlint -c vite.config.ts",
+    "bug": "oxlint -c vite.config.ts index.ts"
   },
   "keywords": [],
   "author": "",
