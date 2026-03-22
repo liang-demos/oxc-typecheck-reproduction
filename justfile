@@ -1,3 +1,7 @@
+init: 
+  cd vp && pnpm i
+  cd pure_oxlint && pnpm i
+
 vpl:
   cd vp && pnpm run lint
 
