@@ -1,0 +1,19 @@
+{
+  "name": "oxc-typecheck-reproduction",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "oxlint": "^1.56.0",
+    "tsgolint": "^0.0.1",
+    "typescript": "^5.9.3"
+  }
+}
