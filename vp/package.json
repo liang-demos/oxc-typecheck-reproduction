@@ -24,11 +24,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "vp pack",
-    "dev": "vp pack --watch",
-    "test": "vp test",
-    "check": "vp check",
-    "prepublishOnly": "vp run build"
+    "lint": "vp lint",
+    "bug": "vp lint index.ts"
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
