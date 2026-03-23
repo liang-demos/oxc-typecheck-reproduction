@@ -5,24 +5,8 @@ Reproduction repo for oxc typecheck issue.
 ## Commands
 
 ```bash
-# Run `vp lint` with vite-plus
-just vpl
-
-# Run bug reproduction with vite-plus
-just vpb
-
-# Run linting with pure oxlint
-just oxl
-
-# Run oxlint with filepath, nothing wrong
-just oxb
+pnpm run lint
+pnpm run bug
 ```
 
-Or run directly with any package manager:
-
-```bash
-cd vp && pnpm run lint
-cd vp && pnpm run bug
-cd pure_oxlint && pnpm run lint
-cd pure_oxlint && pnpm run bug
-```
+Compare the output. And in this case, the same file will have two different check results with different commands.
